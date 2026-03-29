@@ -1,183 +1,675 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" class="scroll-smooth">
 <head>
-    
-    <title>Pratik Amberkar - My Resume</title>
-    <meta name="description" content="I am Pratik Amberkar and this is my online resume. I am a BE (CSE) graduate and have experience in the IT industry as a web developer dedicate to developing and optimizing interactive, user-friendly websites with capability to work hard and put forward sincere efforts for the betterment of the organization." />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-
-    <link rel="shortcut icon" type="image/x-icon" href="images/favicon.ico"/>
-
-    <link rel="stylesheet" href="css/styles.css">
-
-    <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Pratik Amberkar | Senior Backend Developer – Laravel, PHP & WordPress Expert Mumbai</title>
+<meta name="description" content="Pratik Amberkar is a Senior Backend Developer with 8+ years of experience in Laravel, PHP, WordPress, REST APIs, MySQL and scalable web systems. Based in Mumbai, India."/>
+<meta name="keywords" content="Pratik Amberkar, Senior Backend Developer, Laravel Developer, PHP Developer, WordPress Expert, REST API, MySQL, Mumbai, India, Pivotroots"/>
+<meta name="author" content="Pratik Amberkar"/>
+<meta property="og:title" content="Pratik Amberkar | Senior Backend Developer"/>
+<meta property="og:description" content="8+ years building high-performance web applications with Laravel, PHP, WordPress and REST APIs. Based in Mumbai, India."/>
+<meta property="og:type" content="website"/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://pratikamberkar.dev"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Frau… rel="stylesheet"/>
+<script>
+tailwind.config = {
+ darkMode: 'class',
+ theme: {
+ extend: {
+ fontFamily: { sans: ['Plus Jakarta Sans','sans-serif'], serif: ['Fraunces','serif'] },
+ colors: {
+ brand: { 50:'#f0f9ff',100:'#e0f2fe',200:'#bae6fd',300:'#7dd3fc',400:'#38bdf8',500:'#0ea5e9',600:'#0284c7',700:'#0369a1',800:'#075985',900:'#0c4a6e' },
+ ink: { 50:'#f8fafc',100:'#f1f5f9',200:'#e2e8f0',300:'#cbd5e1',400:'#94a3b8',500:'#64748b',600:'#475569',700:'#334155',800:'#1e293b',900:'#0f172a' }
+ },
+ animation: {
+ 'fade-up':'fadeUp .6s ease forwards',
+ 'fade-in':'fadeIn .5s ease forwards',
+ 'pulse-slow':'pulse 3s ease-in-out infinite',
+ },
+ keyframes: {
+ fadeUp:{'0%':{opacity:'0',transform:'translateY(28px)'},'100%':{opacity:'1',transform:'translateY(0)'}},
+ fadeIn:{'0%':{opacity:'0'},'100%':{opacity:'1'}},
+ }
+ }
+ }
+}
+</script>
+<style>
+ body{font-family:'Plus Jakarta Sans',sans-serif;}
+ h1,h2,h3,.serif{font-family:'Fraunces',serif;}
+ .delay-100{animation-delay:.1s}.delay-200{animation-delay:.2s}.delay-300{animation-delay:.3s}.delay-400{animation-delay:.4s}.delay-500{animation-delay:.5s}
+ .opacity-0{opacity:0}
+ .nav-blur{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);}
+ @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+ .float{animation:float 4s ease-in-out infinite;}
+ .gradient-text{background:linear-gradient(135deg,#0ea5e9,#6366f1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+ .card-hover{transition:transform .3s ease,box-shadow .3s ease;}
+ .card-hover:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.12);}
+ .dark .card-hover:hover{box-shadow:0 20px 40px rgba(0,0,0,.4);}
+ .skill-pill{transition:all .25s ease;}
+ .skill-pill:hover{transform:scale(1.05);}
+ .timeline-line{position:relative;}
+ .timeline-line::before{content:'';position:absolute;left:7px;top:24px;bottom:0;width:2px;background:linear-gradient(to bottom,#0ea5e9,transparent);}
+ input,textarea{outline:none;}
+ ::-webkit-scrollbar{width:6px;}
+ ::-webkit-scrollbar-track{background:#f1f5f9;}
+ ::-webkit-scrollbar-thumb{background:#0ea5e9;border-radius:6px;}
+ .dark ::-webkit-scrollbar-track{background:#1e293b;}
+ .section-reveal{opacity:0;transform:translateY(32px);transition:opacity .7s ease,transform .7s ease;}
+ .section-reveal.visible{opacity:1;transform:translateY(0);}
+</style>
 </head>
+<body class="bg-ink-50 text-ink-900 dark:bg-ink-900 dark:text-ink-100 transition-colors duration-300">
 
-<body>
-    
-    <div class="main">
-        
-        <div class="container">
-            
-            <div class="left-box">
+<!-- NAV -->
+<header class="fixed top-0 w-full z-50 nav-blur bg-ink-50/80 dark:bg-ink-900/80 border-b border-ink-200 dark:border-ink-700 transition-colors duration-300">
+ <nav class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between" aria-label="Main navigation">
+ <a href="#hero" class="serif text-xl font-bold gradient-text">PA</a>
+ <div class="hidden md:flex items-center gap-7">
+ <a href="#about" class="text-sm font-medium text-ink-500 dark:text-ink-400 hover:text-brand-500 transition-colors">About</a>
+ <a href="#skills" class="text-sm font-medium text-ink-500 dark:text-ink-400 hover:text-brand-500 transition-colors">Skills</a>
+ <a href="#experience" class="text-sm font-medium text-ink-500 dark:text-ink-400 hover:text-brand-500 transition-colors">Experience</a>
+ <a href="#education" class="text-sm font-medium text-ink-500 dark:text-ink-400 hover:text-brand-500 transition-colors">Education</a>
+ <a href="#contact" class="text-sm font-medium text-ink-500 dark:text-ink-400 hover:text-brand-500 transition-colors">Contact</a>
+ </div>
+ <div class="flex items-center gap-3">
+ <button id="themeToggle" aria-label="Toggle dark mode" class="w-9 h-9 rounded-full bg-ink-200 dark:bg-ink-700 flex items-center justify-center hover:bg-brand-100 dark:hover:bg-brand-900 transition-colors">
+ <svg id="sunIcon" class="w-4 h-4 text-amber-500 hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm0 15a5 5 0 100-10 5 5 0 000 10zm8-4a1 1 0 110 2h-1a1 1 0 110-2h1zM4 13a1 1 0 110-2H3a1 1 0 110 2h1zm13.66-6.24a1 1 0 010 1.41l-.71.71a1 1 0 01-1.41-1.41l.71-.71a1 1 0 011.41 0zM7.05 17.37a1 1 0 010 1.41l-.71.71a1 1 0 01-1.41-1.41l.71-.71a1 1 0 011.41 0zM12 20a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zm6.36-3.05a1 1 0 011.41 0l.71.71a1 1 0 01-1.41 1.41l-.71-.71a1 1 0 010-1.41zM5.64 5.64a1 1 0 011.41 0l.71.71A1 1 0 016.35 7.76l-.71-.71a1 1 0 010-1.41z"/></svg>
+ <svg id="moonIcon" class="w-4 h-4 text-ink-600 dark:text-ink-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+ </button>
+ <a href="./assets/pratik_amberkar_resume.pdf" class="hidden sm:inline-flex items-center gap-2 bg-brand-500 hover:bg-brand-600 text-white text-sm font-semibold px-4 py-2 rounded-full transition-all duration-200 hover:shadow-lg hover:shadow-brand-200 dark:hover:shadow-brand-900" target="_blank">
+ <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/></svg>
+ Download CV
+ </a>
+ <button id="mobileMenuBtn" aria-label="Open menu" class="md:hidden w-9 h-9 rounded-full bg-ink-200 dark:bg-ink-700 flex items-center justify-center">
+ <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+ </button>
+ </div>
+ </nav>
+ <div id="mobileMenu" class="hidden md:hidden px-4 pb-4 flex flex-col gap-3 border-t border-ink-200 dark:border-ink-700 pt-3">
+ <a href="#about" class="text-sm font-medium text-ink-600 dark:text-ink-300 hover:text-brand-500 transition-colors">About</a>
+ <a href="#skills" class="text-sm font-medium text-ink-600 dark:text-ink-300 hover:text-brand-500 transition-colors">Skills</a>
+ <a href="#experience" class="text-sm font-medium text-ink-600 dark:text-ink-300 hover:text-brand-500 transition-colors">Experience</a>
+ <a href="#education" class="text-sm font-medium text-ink-600 dark:text-ink-300 hover:text-brand-500 transition-colors">Education</a>
+ <a href="#contact" class="text-sm font-medium text-ink-600 dark:text-ink-300 hover:text-brand-500 transition-colors">Contact</a>
+ <a href="./assets/pratik_amberkar_resume.pdf" class="inline-flex items-center gap-2 bg-brand-500 text-white text-sm font-semibold px-4 py-2 rounded-full w-fit" target="_blank">
+ <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/></svg>
+ Download CV
+ </a>
+ </div>
+</header>
 
-                <div class="card-left">
-                    
-                    <div class="image-container">
-                        <img src="images/pratik-amberkar.jpg" alt="Pratik Amberkar" style="width:100%">
-                        <div class="image-text">
-                            <h2>Pratik Amberkar</h2>
-                            <span class="card-badge">Web Developer</span>
-                            <div class="card-social">
-                                <a href="https://www.linkedin.com/in/pratik-amberkar-9319471aa/" class="social-link" target="_blank"><i class="fa fa-linkedin"></i></a>
-                                <a href="https://github.com/pratikamberkar" class="social-link" target="_blank"><i class="fa fa-github"></i></a>
-                                <a href="https://www.youtube.com/user/pratik5amberkar" class="social-link" target="_blank"><i class="fa fa-youtube"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="card-bottom">
-                        <p><i class="fa fa-home"></i> Mumbai, Maharashtra</p>
-                        <p><a href="mailto:pratikamberkar5@gmail.com"><i class="fa fa-envelope"></i> pratikamberkar5@gmail.com</a></p>
-                        <p><i class="fa fa-phone"></i> 8286619460</p>
-                        <hr>
-                        
-                        <p class="skills"><b><i class="fa fa-asterisk"></i>Skills</b></p>
-                        
-                        <p>HTML</p>
-                        <div class="skills-list">
-                            <div class="skills-percent" style="height:18px;width:95%"></div>
-                        </div>
+<!-- HERO -->
+<section id="hero" class="min-h-screen flex items-center pt-16 bg-gradient-to-br from-ink-50 via-brand-50/40 to-indigo-50/30 dark:from-ink-900 dark:via-ink-800 dark:to-ink-900 overflow-hidden relative">
+ <div class="absolute top-20 right-0 w-96 h-96 bg-brand-200/30 dark:bg-brand-900/20 rounded-full blur-3xl pointer-events-none"></div>
+ <div class="absolute bottom-20 left-0 w-64 h-64 bg-indigo-200/20 dark:bg-indigo-900/20 rounded-full blur-3xl pointer-events-none"></div>
+ <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20 w-full">
+ <div class="flex flex-col lg:grid lg:grid-cols-2 gap-10 lg:gap-12 items-center">
+<!-- Text -->
+ <div class="w-full text-center lg:text-left order-2 lg:order-1">
+ <div class="animate-fade-up opacity-0 inline-flex items-center gap-2 bg-brand-100 dark:bg-brand-900/50 text-brand-600 dark:text-brand-400 text-xs font-bold px-4 py-2 rounded-full mb-6 uppercase tracking-widest">
+ <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse-slow"></span>
+ Available for Opportunities
+ </div>
+ <h1 class="animate-fade-up delay-100 opacity-0 serif text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.05] mb-5">
+ Pratik<br/><span class="gradient-text">Amberkar</span>
+ </h1>
+ <p class="animate-fade-up delay-200 opacity-0 text-lg sm:text-xl font-semibold text-ink-700 dark:text-ink-300 mb-3">Senior Backend Developer</p>
+ <p class="animate-fade-up delay-300 opacity-0 text-ink-500 dark:text-ink-400 text-base sm:text-lg leading-relaxed max-w-lg mx-auto lg:mx-0 mb-8">
+ 8+ years building high-performance web applications with Laravel, PHP &amp; WordPress. Specialized in scalable backend systems, REST APIs, and CMS platforms.
+ </p>
+ <div class="animate-fade-up delay-400 opacity-0 flex flex-wrap justify-center lg:justify-start gap-4 mb-10">
+ <a href="#experience" class="inline-flex items-center gap-2 bg-brand-500 hover:bg-brand-600 text-white font-semibold px-6 py-3 rounded-full transition-all duration-200 hover:shadow-xl hover:shadow-brand-200 dark:hover:shadow-brand-900/50 hover:-translate-y-0.5">
+ View Experience
+ <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+ </a>
+ <a href="#contact" class="inline-flex items-center gap-2 border-2 border-brand-500 text-brand-600 dark:text-brand-400 font-semibold px-6 py-3 rounded-full hover:bg-brand-50 dark:hover:bg-brand-900/30 transition-all duration-200 hover:-translate-y-0.5">
+ Get in Touch
+ </a>
+ </div>
+ <div class="animate-fade-up delay-500 opacity-0 flex justify-center lg:justify-start gap-6">
+ <div class="text-center lg:text-left"><p class="serif text-3xl font-bold text-ink-900 dark:text-ink-100">8+</p><p class="text-xs text-ink-400 uppercase tracking-wider mt-1">Years Exp.</p></div>
+ <div class="w-px bg-ink-200 dark:bg-ink-700"></div>
+ <div class="text-center lg:text-left"><p class="serif text-3xl font-bold text-ink-900 dark:text-ink-100">4</p><p class="text-xs text-ink-400 uppercase tracking-wider mt-1">Companies</p></div>
+ <div class="w-px bg-ink-200 dark:bg-ink-700"></div>
+ <div class="text-center lg:text-left"><p class="serif text-3xl font-bold text-ink-900 dark:text-ink-100">B.E.</p><p class="text-xs text-ink-400 uppercase tracking-wider mt-1">Computer Eng.</p></div>
+ </div>
+ </div>
+<!-- Avatar -->
+ <div class="flex justify-center items-center order-1 lg:order-2 w-full">
+ <div class="float relative w-48 h-48 sm:w-60 sm:h-60 lg:w-72 lg:h-72 rounded-3xl bg-gradient-to-br from-brand-400 to-indigo-500 shadow-2xl flex items-center justify-center flex-shrink-0">
+ <span class="serif text-white text-6xl sm:text-7xl lg:text-8xl font-bold opacity-90">PA</span>
+ <div class="absolute -top-4 -right-4 bg-white dark:bg-ink-800 rounded-2xl px-3 py-1.5 sm:px-4 sm:py-2 shadow-xl text-xs sm:text-sm font-semibold text-ink-700 dark:text-ink-200 border border-ink-100 dark:border-ink-700 whitespace-nowrap">🚀 Laravel Expert</div>
+ <div class="absolute -bottom-4 -left-4 bg-white dark:bg-ink-800 rounded-2xl px-3 py-1.5 sm:px-4 sm:py-2 shadow-xl text-xs sm:text-sm font-semibold text-ink-700 dark:text-ink-200 border border-ink-100 dark:border-ink-700 whitespace-nowrap">⚡ 8+ Years</div>
+ </div>
+ </div>
+ </div>
+ </div>
+</section>
 
-                        <p>CSS</p>
-                        <div class="skills-list">
-                            <div class="skills-percent" style="height:18px;width:93%"></div>
-                        </div>
+<!-- ABOUT -->
+<section id="about" class="py-24 bg-white dark:bg-ink-800 transition-colors duration-300">
+ <div class="max-w-6xl mx-auto px-4 sm:px-6">
+ <div class="section-reveal">
+ <p class="text-brand-500 text-xs font-bold uppercase tracking-widest mb-2">Who I Am</p>
+ <h2 class="serif text-4xl sm:text-5xl font-bold mb-4">About Me</h2>
+ <div class="w-12 h-1 bg-gradient-to-r from-brand-500 to-indigo-500 rounded-full mb-12"></div>
+ </div>
+ <div class="grid lg:grid-cols-5 gap-12 items-start">
+ <div class="lg:col-span-3 section-reveal space-y-4 text-ink-600 dark:text-ink-300 text-base leading-relaxed">
+ <p>I am a <strong class="text-ink-900 dark:text-ink-100">Senior Backend Developer</strong> with 8+ years of experience designing, developing, and optimizing high-performance web applications.</p>
+ <p>Specialized in <strong class="text-ink-900 dark:text-ink-100">PHP (Core PHP, Laravel) and WordPress</strong>, with additional proficiency in frontend technologies (HTML, CSS, JavaScript, Bootstrap) for seamless full-stack development.</p>
+ <p>Skilled in building <strong class="text-ink-900 dark:text-ink-100">scalable backend systems, custom CMS platforms, RESTful APIs</strong>, and secure third-party integrations.</p>
+ <p>Strong collaborator with <strong class="text-ink-900 dark:text-ink-100">leadership abilities</strong> — mentoring new hires, working across teams, and ensuring client satisfaction through on-time, high-quality delivery.</p>
+ <div class="flex flex-wrap gap-3 pt-2">
+ <span class="inline-flex items-center gap-1.5 text-sm text-ink-600 dark:text-ink-300"><span class="text-brand-500">📍</span> Mumbai, India</span>
+ <span class="inline-flex items-center gap-1.5 text-sm text-ink-600 dark:text-ink-300"><span class="text-brand-500">📞</span> +91 82866 19460</span>
+ <span class="inline-flex items-center gap-1.5 text-sm text-ink-600 dark:text-ink-300"><span class="text-brand-500">✉️</span> pratikamberkar5@gmail.com</span>
+ </div>
+ <div class="flex flex-wrap gap-3 pt-2">
+ <span class="inline-flex items-center gap-1.5 text-sm text-ink-600 dark:text-ink-300"><span>🌐</span> English, Hindi, Marathi</span>
+ <span class="inline-flex items-center gap-1.5 text-sm text-ink-600 dark:text-ink-300"><span>🎮</span> Video Games &amp; Reading</span>
+ </div>
+ <div class="pt-4">
+ <a href="./assets/pratik_amberkar_resume.pdf" class="inline-flex items-center gap-2 bg-ink-900 dark:bg-ink-100 text-white dark:text-ink-900 font-semibold px-6 py-3 rounded-full transition-all duration-200 hover:shadow-lg hover:-translate-y-0.5 text-sm" target="_blank">
+ <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/></svg>
+ Download Full CV
+ </a>
+ </div>
+ </div>
+ <div class="lg:col-span-2 section-reveal grid grid-cols-2 gap-4">
+ <div class="bg-brand-50 dark:bg-brand-900/20 rounded-2xl p-5 text-center card-hover border border-brand-100 dark:border-brand-800">
+ <p class="serif text-4xl font-bold text-brand-600 dark:text-brand-400">8+</p>
+ <p class="text-xs text-ink-500 dark:text-ink-400 uppercase tracking-wider mt-2">Years Experience</p>
+ </div>
+ <div class="bg-indigo-50 dark:bg-indigo-900/20 rounded-2xl p-5 text-center card-hover border border-indigo-100 dark:border-indigo-800">
+ <p class="serif text-4xl font-bold text-indigo-600 dark:text-indigo-400">4</p>
+ <p class="text-xs text-ink-500 dark:text-ink-400 uppercase tracking-wider mt-2">Companies</p>
+ </div>
+ <div class="bg-green-50 dark:bg-green-900/20 rounded-2xl p-5 text-center card-hover border border-green-100 dark:border-green-800">
+ <p class="serif text-4xl font-bold text-green-600 dark:text-green-400">B.E.</p>
+ <p class="text-xs text-ink-500 dark:text-ink-400 uppercase tracking-wider mt-2">Computer Eng.</p>
+ </div>
+ <div class="bg-amber-50 dark:bg-amber-900/20 rounded-2xl p-5 text-center card-hover border border-amber-100 dark:border-amber-800">
+ <p class="serif text-4xl font-bold text-amber-600 dark:text-amber-400">IBM</p>
+ <p class="text-xs text-ink-500 dark:text-ink-400 uppercase tracking-wider mt-2">Certified</p>
+ </div>
+ </div>
+ </div>
+ </div>
+</section>
 
-                        <p>Bootstrap</p>
-                        <div class="skills-list">
-                            <div class="skills-percent" style="height:18px;width:91%"></div>
-                        </div>
+<!-- SKILLS -->
+<section id="skills" class="py-24 bg-ink-50 dark:bg-ink-900 transition-colors duration-300">
+ <div class="max-w-6xl mx-auto px-4 sm:px-6">
+ <div class="section-reveal">
+ <p class="text-brand-500 text-xs font-bold uppercase tracking-widest mb-2">What I Work With</p>
+ <h2 class="serif text-4xl sm:text-5xl font-bold mb-4">Skills & Tools</h2>
+ <div class="w-12 h-1 bg-gradient-to-r from-brand-500 to-indigo-500 rounded-full mb-12"></div>
+ </div>
+ <div class="space-y-6">
 
-                        <p>WordPress</p>
-                        <div class="skills-list">
-                            <div class="skills-percent" style="height:18px;width:91%"></div>
-                        </div>
+<!-- Backend -->
+ <div class="section-reveal bg-white dark:bg-ink-800 rounded-2xl p-6 border border-ink-100 dark:border-ink-700">
+ <div class="flex items-center gap-3 mb-5">
+ <div class="w-9 h-9 rounded-xl bg-brand-100 dark:bg-brand-900/40 flex items-center justify-center text-lg">⚙️</div>
+ <p class="text-sm font-bold text-brand-600 dark:text-brand-400 uppercase tracking-widest">Backend & Server</p>
+ </div>
+ <div class="flex flex-wrap gap-2">
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-brand-400 hover:bg-brand-50 dark:hover:bg-brand-900/30 hover:text-brand-600 dark:hover:text-brand-400 transition-all cursor-default">PHP (Core)</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-brand-400 hover:bg-brand-50 dark:hover:bg-brand-900/30 hover:text-brand-600 dark:hover:text-brand-400 transition-all cursor-default">Laravel</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-brand-400 hover:bg-brand-50 dark:hover:bg-brand-900/30 hover:text-brand-600 dark:hover:text-brand-400 transition-all cursor-default">MySQL</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-brand-400 hover:bg-brand-50 dark:hover:bg-brand-900/30 hover:text-brand-600 dark:hover:text-brand-400 transition-all cursor-default">REST APIs</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-brand-400 hover:bg-brand-50 dark:hover:bg-brand-900/30 hover:text-brand-600 dark:hover:text-brand-400 transition-all cursor-default">Apache HTTP Server</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-brand-400 hover:bg-brand-50 dark:hover:bg-brand-900/30 hover:text-brand-600 dark:hover:text-brand-400 transition-all cursor-default">Nginx</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-brand-400 hover:bg-brand-50 dark:hover:bg-brand-900/30 hover:text-brand-600 dark:hover:text-brand-400 transition-all cursor-default">cPanel / WHM</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-brand-400 hover:bg-brand-50 dark:hover:bg-brand-900/30 hover:text-brand-600 dark:hover:text-brand-400 transition-all cursor-default">Ubuntu</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-brand-400 hover:bg-brand-50 dark:hover:bg-brand-900/30 hover:text-brand-600 dark:hover:text-brand-400 transition-all cursor-default">GCP</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-brand-400 hover:bg-brand-50 dark:hover:bg-brand-900/30 hover:text-brand-600 dark:hover:text-brand-400 transition-all cursor-default">AWS</span>
+ </div>
+ </div>
 
-                        <p>Opencart</p>
-                        <div class="skills-list">
-                            <div class="skills-percent" style="height:18px;width:89%"></div>
-                        </div>
+<!-- CMS -->
+ <div class="section-reveal bg-white dark:bg-ink-800 rounded-2xl p-6 border border-ink-100 dark:border-ink-700">
+ <div class="flex items-center gap-3 mb-5">
+ <div class="w-9 h-9 rounded-xl bg-purple-100 dark:bg-purple-900/40 flex items-center justify-center text-lg">🗂️</div>
+ <p class="text-sm font-bold text-purple-600 dark:text-purple-400 uppercase tracking-widest">CMS & Platforms</p>
+ </div>
+ <div class="flex flex-wrap gap-2">
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-purple-400 hover:bg-purple-50 dark:hover:bg-purple-900/30 hover:text-purple-600 dark:hover:text-purple-400 transition-all cursor-default">WordPress</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-purple-400 hover:bg-purple-50 dark:hover:bg-purple-900/30 hover:text-purple-600 dark:hover:text-purple-400 transition-all cursor-default">WordPress REST API</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-purple-400 hover:bg-purple-50 dark:hover:bg-purple-900/30 hover:text-purple-600 dark:hover:text-purple-400 transition-all cursor-default">Shopify</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-purple-400 hover:bg-purple-50 dark:hover:bg-purple-900/30 hover:text-purple-600 dark:hover:text-purple-400 transition-all cursor-default">OpenCart</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-purple-400 hover:bg-purple-50 dark:hover:bg-purple-900/30 hover:text-purple-600 dark:hover:text-purple-400 transition-all cursor-default">Custom Plugin Dev</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-purple-400 hover:bg-purple-50 dark:hover:bg-purple-900/30 hover:text-purple-600 dark:hover:text-purple-400 transition-all cursor-default">Custom Theme Dev</span>
+ </div>
+ </div>
 
-                        <p>Photoshop</p>
-                        <div class="skills-list">
-                            <div class="skills-percent" style="height:18px;width:70%"></div>
-                        </div>
+<!-- Frontend -->
+ <div class="section-reveal bg-white dark:bg-ink-800 rounded-2xl p-6 border border-ink-100 dark:border-ink-700">
+ <div class="flex items-center gap-3 mb-5">
+ <div class="w-9 h-9 rounded-xl bg-indigo-100 dark:bg-indigo-900/40 flex items-center justify-center text-lg">🎨</div>
+ <p class="text-sm font-bold text-indigo-600 dark:text-indigo-400 uppercase tracking-widest">Frontend</p>
+ </div>
+ <div class="flex flex-wrap gap-2">
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-900/30 hover:text-indigo-600 dark:hover:text-indigo-400 transition-all cursor-default">HTML5</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-900/30 hover:text-indigo-600 dark:hover:text-indigo-400 transition-all cursor-default">CSS3</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-900/30 hover:text-indigo-600 dark:hover:text-indigo-400 transition-all cursor-default">JavaScript</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-900/30 hover:text-indigo-600 dark:hover:text-indigo-400 transition-all cursor-default">jQuery</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-900/30 hover:text-indigo-600 dark:hover:text-indigo-400 transition-all cursor-default">Bootstrap 4</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-900/30 hover:text-indigo-600 dark:hover:text-indigo-400 transition-all cursor-default">SASS</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-900/30 hover:text-indigo-600 dark:hover:text-indigo-400 transition-all cursor-default">Responsive Design</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-900/30 hover:text-indigo-600 dark:hover:text-indigo-400 transition-all cursor-default">Zeplin / Photoshop Layouts</span>
+ </div>
+ </div>
 
-                        <p>Javascript</p>
-                        <div class="skills-list">
-                            <div class="skills-percent" style="height:18px;width:60%"></div>
-                        </div>
+<!-- Other -->
+ <div class="section-reveal bg-white dark:bg-ink-800 rounded-2xl p-6 border border-ink-100 dark:border-ink-700">
+ <div class="flex items-center gap-3 mb-5">
+ <div class="w-9 h-9 rounded-xl bg-green-100 dark:bg-green-900/40 flex items-center justify-center text-lg">🌟</div>
+ <p class="text-sm font-bold text-green-600 dark:text-green-400 uppercase tracking-widest">Other Strengths</p>
+ </div>
+ <div class="flex flex-wrap gap-2">
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-green-400 hover:bg-green-50 dark:hover:bg-green-900/30 hover:text-green-600 dark:hover:text-green-400 transition-all cursor-default">SEO Optimization</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-green-400 hover:bg-green-50 dark:hover:bg-green-900/30 hover:text-green-600 dark:hover:text-green-400 transition-all cursor-default">Speed Optimization</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-green-400 hover:bg-green-50 dark:hover:bg-green-900/30 hover:text-green-600 dark:hover:text-green-400 transition-all cursor-default">GTmetrix / Pingdom</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-green-400 hover:bg-green-50 dark:hover:bg-green-900/30 hover:text-green-600 dark:hover:text-green-400 transition-all cursor-default">SSL Setup</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-green-400 hover:bg-green-50 dark:hover:bg-green-900/30 hover:text-green-600 dark:hover:text-green-400 transition-all cursor-default">DNS & Domain Config</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-green-400 hover:bg-green-50 dark:hover:bg-green-900/30 hover:text-green-600 dark:hover:text-green-400 transition-all cursor-default">Team Leadership</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-green-400 hover:bg-green-50 dark:hover:bg-green-900/30 hover:text-green-600 dark:hover:text-green-400 transition-all cursor-default">Mentoring</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-green-400 hover:bg-green-50 dark:hover:bg-green-900/30 hover:text-green-600 dark:hover:text-green-400 transition-all cursor-default">Client Handling</span>
+ <span class="skill-pill bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 px-4 py-2 rounded-full text-sm font-medium hover:border-green-400 hover:bg-green-50 dark:hover:bg-green-900/30 hover:text-green-600 dark:hover:text-green-400 transition-all cursor-default">Android Studio (Java)</span>
+ </div>
+ </div>
+ </div>
+ </div>
+</section>
 
-                        <p>PHP</p>
-                        <div class="skills-list">
-                            <div class="skills-percent" style="height:18px;width:60%"></div>
-                        </div>
+<!-- EXPERIENCE -->
+<section id="experience" class="py-24 bg-white dark:bg-ink-800 transition-colors duration-300">
+ <div class="max-w-6xl mx-auto px-4 sm:px-6">
+ <div class="section-reveal">
+ <p class="text-brand-500 text-xs font-bold uppercase tracking-widest mb-2">Career Journey</p>
+ <h2 class="serif text-4xl sm:text-5xl font-bold mb-4">Work Experience</h2>
+ <div class="w-12 h-1 bg-gradient-to-r from-brand-500 to-indigo-500 rounded-full mb-12"></div>
+ </div>
+ <div class="max-w-3xl timeline-line space-y-8 pl-8">
 
-                        <p>MYSQL</p>
-                        <div class="skills-list">
-                            <div class="skills-percent" style="height:18px;width:60%"></div>
-                        </div>
+<!-- Pivotroots -->
+ <div class="section-reveal relative">
+ <div class="absolute -left-8 top-1 w-4 h-4 rounded-full bg-brand-500 ring-4 ring-brand-100 dark:ring-brand-900/50"></div>
+ <div class="bg-ink-50 dark:bg-ink-900 rounded-2xl p-6 border border-ink-100 dark:border-ink-700 card-hover">
+ <div class="flex flex-wrap items-start justify-between gap-3 mb-1">
+ <div>
+ <div class="flex flex-wrap items-center gap-2 mb-1">
+ <h3 class="font-bold text-lg text-ink-900 dark:text-ink-100">Senior Backend Developer</h3>
+ <span class="bg-green-100 dark:bg-green-900/40 text-green-700 dark:text-green-400 text-xs font-bold px-3 py-0.5 rounded-full">Current</span>
+ </div>
+ <p class="text-brand-500 font-semibold">Pivotroots</p>
+ </div>
+ <span class="text-xs text-ink-400 font-medium bg-ink-100 dark:bg-ink-800 px-3 py-1 rounded-full whitespace-nowrap">Aug 2022 – Present</span>
+ </div>
+ <ul class="mt-4 space-y-2 text-ink-500 dark:text-ink-400 text-sm leading-relaxed list-none">
+ <li class="flex gap-2"><span class="text-brand-400 mt-0.5">▸</span>Maintaining and enhancing site features, troubleshooting issues, and creating new functionality in existing websites.</li>
+ <li class="flex gap-2"><span class="text-brand-400 mt-0.5">▸</span>Developing REST APIs that enable seamless interoperability between different systems.</li>
+ <li class="flex gap-2"><span class="text-brand-400 mt-0.5">▸</span>Investigating and resolving client issues with regular follow-ups.</li>
+ <li class="flex gap-2"><span class="text-brand-400 mt-0.5">▸</span>Collaborating closely with team members and cross-functional teams.</li>
+ <li class="flex gap-2"><span class="text-brand-400 mt-0.5">▸</span>Improving site performance using GTmetrix and Pingdom Speed Test to identify bottlenecks.</li>
+ </ul>
+ </div>
+ </div>
 
-                        <br>
-                    </div>
+<!-- 3 Minds Digital -->
+ <div class="section-reveal relative">
+ <div class="absolute -left-8 top-1 w-4 h-4 rounded-full bg-indigo-400 ring-4 ring-indigo-100 dark:ring-indigo-900/50"></div>
+ <div class="bg-ink-50 dark:bg-ink-900 rounded-2xl p-6 border border-ink-100 dark:border-ink-700 card-hover">
+ <div class="flex flex-wrap items-start justify-between gap-3 mb-1">
+ <div>
+ <h3 class="font-bold text-lg text-ink-900 dark:text-ink-100 mb-1">Web Developer</h3>
+ <p class="text-indigo-500 font-semibold">3 Minds Digital</p>
+ </div>
+ <span class="text-xs text-ink-400 font-medium bg-ink-100 dark:bg-ink-800 px-3 py-1 rounded-full whitespace-nowrap">Sep 2021 – Aug 2022</span>
+ </div>
+ <ul class="mt-4 space-y-2 text-ink-500 dark:text-ink-400 text-sm leading-relaxed">
+ <li class="flex gap-2"><span class="text-indigo-400 mt-0.5">▸</span>Creating responsive CMS websites with multiple functionalities as per client requirements.</li>
+ <li class="flex gap-2"><span class="text-indigo-400 mt-0.5">▸</span>Building landing pages and customizing WordPress themes and plugins.</li>
+ <li class="flex gap-2"><span class="text-indigo-400 mt-0.5">▸</span>Improving website speed using GTmetrix and Pingdom Speed Test.</li>
+ <li class="flex gap-2"><span class="text-indigo-400 mt-0.5">▸</span>Creating professional web page templates from Zeplin designs.</li>
+ </ul>
+ </div>
+ </div>
 
-                </div>
+<!-- Aarav Infotech -->
+ <div class="section-reveal relative">
+ <div class="absolute -left-8 top-1 w-4 h-4 rounded-full bg-amber-400 ring-4 ring-amber-100 dark:ring-amber-900/50"></div>
+ <div class="bg-ink-50 dark:bg-ink-900 rounded-2xl p-6 border border-ink-100 dark:border-ink-700 card-hover">
+ <div class="flex flex-wrap items-start justify-between gap-3 mb-1">
+ <div>
+ <h3 class="font-bold text-lg text-ink-900 dark:text-ink-100 mb-1">Web Expert</h3>
+ <p class="text-amber-500 font-semibold">Aarav Infotech India Pvt. Ltd.</p>
+ </div>
+ <span class="text-xs text-ink-400 font-medium bg-ink-100 dark:bg-ink-800 px-3 py-1 rounded-full whitespace-nowrap">Jul 2020 – Sep 2021</span>
+ </div>
+ <ul class="mt-4 space-y-2 text-ink-500 dark:text-ink-400 text-sm leading-relaxed">
+ <li class="flex gap-2"><span class="text-amber-400 mt-0.5">▸</span>Monthly website maintenance including speed testing, security, backups, and broken link checks.</li>
+ <li class="flex gap-2"><span class="text-amber-400 mt-0.5">▸</span>Creating responsive CMS websites with custom functionalities.</li>
+ <li class="flex gap-2"><span class="text-amber-400 mt-0.5">▸</span>Customizing WordPress themes and plugins; building templates from Photoshop layouts.</li>
+ <li class="flex gap-2"><span class="text-amber-400 mt-0.5">▸</span>Client handling — investigating and resolving issues in a timely manner.</li>
+ </ul>
+ </div>
+ </div>
 
-            </div>
+<!-- NS Media Solution -->
+ <div class="section-reveal relative">
+ <div class="absolute -left-8 top-1 w-4 h-4 rounded-full bg-ink-400 ring-4 ring-ink-100 dark:ring-ink-700"></div>
+ <div class="bg-ink-50 dark:bg-ink-900 rounded-2xl p-6 border border-ink-100 dark:border-ink-700 card-hover">
+ <div class="flex flex-wrap items-start justify-between gap-3 mb-1">
+ <div>
+ <h3 class="font-bold text-lg text-ink-900 dark:text-ink-100 mb-1">Web Developer</h3>
+ <p class="text-ink-400 font-semibold">NS Media Solution</p>
+ </div>
+ <span class="text-xs text-ink-400 font-medium bg-ink-100 dark:bg-ink-800 px-3 py-1 rounded-full whitespace-nowrap">Jul 2017 – Jun 2021</span>
+ </div>
+ <ul class="mt-4 space-y-2 text-ink-500 dark:text-ink-400 text-sm leading-relaxed">
+ <li class="flex gap-2"><span class="text-ink-400 mt-0.5">▸</span>Managing websites with 2–3 developers; training new hires.</li>
+ <li class="flex gap-2"><span class="text-ink-400 mt-0.5">▸</span>Server management on cPanel/WHM; DNS and domain configuration.</li>
+ <li class="flex gap-2"><span class="text-ink-400 mt-0.5">▸</span>Installing SSL certificates on domains and sub-domains.</li>
+ <li class="flex gap-2"><span class="text-ink-400 mt-0.5">▸</span>Managing cloud infrastructure on GCP and AWS.</li>
+ <li class="flex gap-2"><span class="text-ink-400 mt-0.5">▸</span>Building web view applications in Android Studio using Java.</li>
+ <li class="flex gap-2"><span class="text-ink-400 mt-0.5">▸</span>Creating reliable documentation of work.</li>
+ </ul>
+ </div>
+ </div>
 
-            <div class="right-box">
+ </div>
+ </div>
+</section>
 
-                <div class="card-right">                   
-                    <div class="about">                        
-                        <h2 class="about-text"><i class="fa fa-user fuser"></i>About Me</h2>
-                        <p>A B.E.(CSE) Graduate has experience in IT Industry as a web developer dedicate to developing and optimizing interactive, user-friendly websites with capability to work hard and put forward sincere efforts for the betterment of the organization.</p>
-                    </div>
-                </div>
+<!-- EDUCATION & CERTIFICATIONS -->
+<section id="education" class="py-24 bg-ink-50 dark:bg-ink-900 transition-colors duration-300">
+ <div class="max-w-6xl mx-auto px-4 sm:px-6">
+ <div class="section-reveal">
+ <p class="text-brand-500 text-xs font-bold uppercase tracking-widest mb-2">Academic Background</p>
+ <h2 class="serif text-4xl sm:text-5xl font-bold mb-4">Education & Certifications</h2>
+ <div class="w-12 h-1 bg-gradient-to-r from-brand-500 to-indigo-500 rounded-full mb-12"></div>
+ </div>
+ <div class="grid md:grid-cols-2 gap-6">
 
-                <div class="work-box">
-                    <div class="work-exp">                        
-                        <h2 class="about-text"><i class="fa fa-briefcase fuser"></i>Work Experience</h2>                                                
-                        <div class="company-exp">
-                            <h5 class="company-work"><b>Web Expert / Aarav Infotech India Pvt. Ltd.</b></h5>
-                            <h6 class="date"><i class="fa fa-calendar fdate"></i>July 2020 - <span class="current">Current</span></h6>
-                            <p>I was hired as a WordPress developer. But due to my honest efforts and excellent performance, the company has appointed me to the position of a web expert.</p>
-                            <hr>
-                        </div>
-                        <div class="company-exp">
-                            <h5 class="company-work"><b>Lead Web Developer / NSMedia Solution</b></h5>
-                            <h6 class="date"><i class="fa fa-calendar fdate"></i>July 2017 - June 2020</h6>
-                            <p>I started working as a trainee web developer, but with my honest efforts and outstanding performance hired me as a web developer. By the time I was leaving, I have been nominated to the position of Lead Web Developer.</p>
-                        </div>
-                    </div>                   
-                </div>
+<!-- Education cards -->
+ <div class="section-reveal space-y-5">
+ <h3 class="font-bold text-lg text-ink-700 dark:text-ink-300 mb-4">🎓 Education</h3>
+ <div class="bg-white dark:bg-ink-800 rounded-2xl p-6 border border-ink-100 dark:border-ink-700 card-hover">
+ <div class="flex items-start gap-4">
+ <div class="w-12 h-12 rounded-xl bg-brand-100 dark:bg-brand-900/40 flex items-center justify-center text-xl flex-shrink-0">🏛️</div>
+ <div>
+ <h4 class="font-bold text-ink-900 dark:text-ink-100">Bachelor of Engineering</h4>
+ <p class="text-brand-500 font-semibold text-sm">Computer Engineering</p>
+ <p class="text-ink-500 dark:text-ink-400 text-sm mt-1">Universal College of Engineering, Mumbai</p>
+ </div>
+ </div>
+ </div>
+ <div class="bg-white dark:bg-ink-800 rounded-2xl p-6 border border-ink-100 dark:border-ink-700 card-hover">
+ <div class="flex items-start gap-4">
+ <div class="w-12 h-12 rounded-xl bg-indigo-100 dark:bg-indigo-900/40 flex items-center justify-center text-xl flex-shrink-0">📘</div>
+ <div>
+ <h4 class="font-bold text-ink-900 dark:text-ink-100">Diploma in Computer Engineering</h4>
+ <p class="text-indigo-500 font-semibold text-sm">Computer Engineering</p>
+ <p class="text-ink-500 dark:text-ink-400 text-sm mt-1">Viva College of Diploma Engineering & Technology</p>
+ </div>
+ </div>
+ </div>
+ <div class="bg-white dark:bg-ink-800 rounded-2xl p-6 border border-ink-100 dark:border-ink-700 card-hover">
+ <div class="flex items-start gap-4">
+ <div class="w-12 h-12 rounded-xl bg-green-100 dark:bg-green-900/40 flex items-center justify-center text-xl flex-shrink-0">🏫</div>
+ <div>
+ <h4 class="font-bold text-ink-900 dark:text-ink-100">SSC (10th)</h4>
+ <p class="text-ink-500 dark:text-ink-400 text-sm mt-1">New English School and Junior College</p>
+ </div>
+ </div>
+ </div>
+ </div>
 
-                <div class="education">                   
-                    <div class="education-box">                        
-                        <h2 class="about-text"><i class="fa fa-book fuser"></i>Education</h2>
-                        <div class="company-exp">
-                            <h5 class="company-work"><b>Universal College of Engineering Mumbai</b></h5>
-                            <h6 class="date">Bachelor of Engineering - BE</h6>
-                            <hr>
-                        </div>
-                        <div class="company-exp">
-                            <h5 class="company-work"><b>VIVA College of Diploma Engineering & Technology</b></h5>
-                            <h6 class="date">Computer Engineering, Diploma</h6>
-                            <hr>
-                        </div>
-                        <div class="company-exp">
-                            <h5 class="company-work"><b>New English School And Junior College</b></h5>
-                            <h6 class="date">10th - SSC(Secondary School Certificate)</h6>
-                        </div>
-                    </div>
-                </div>
+<!-- Certifications & Extra -->
+ <div class="section-reveal space-y-5">
+ <h3 class="font-bold text-lg text-ink-700 dark:text-ink-300 mb-4">📜 Certifications & More</h3>
+ <div class="bg-white dark:bg-ink-800 rounded-2xl p-6 border border-ink-100 dark:border-ink-700 card-hover">
+ <div class="flex items-start gap-4">
+ <div class="w-12 h-12 rounded-xl bg-blue-100 dark:bg-blue-900/40 flex items-center justify-center text-xl flex-shrink-0">🏅</div>
+ <div>
+ <h4 class="font-bold text-ink-900 dark:text-ink-100">Python for Data Science, AI & Development</h4>
+ <p class="text-blue-500 font-semibold text-sm">IBM — via Coursera</p>
+ <p class="text-ink-500 dark:text-ink-400 text-sm mt-1">Completed certification in Python, data science fundamentals, and AI development.</p>
+ </div>
+ </div>
+ </div>
+ <div class="bg-white dark:bg-ink-800 rounded-2xl p-6 border border-ink-100 dark:border-ink-700 card-hover">
+ <div class="flex items-start gap-4">
+ <div class="w-12 h-12 rounded-xl bg-amber-100 dark:bg-amber-900/40 flex items-center justify-center text-xl flex-shrink-0">💡</div>
+ <div>
+ <h4 class="font-bold text-ink-900 dark:text-ink-100">Additional Capabilities</h4>
+ <ul class="text-ink-500 dark:text-ink-400 text-sm mt-2 space-y-1">
+ <li class="flex gap-2"><span class="text-amber-400">▸</span>Self-motivated with a positive attitude</li>
+ <li class="flex gap-2"><span class="text-amber-400">▸</span>Works well in multicultural environments</li>
+ <li class="flex gap-2"><span class="text-amber-400">▸</span>Quick learner</li>
+ </ul>
+ </div>
+ </div>
+ </div>
+ <div class="bg-white dark:bg-ink-800 rounded-2xl p-6 border border-ink-100 dark:border-ink-700 card-hover">
+ <div class="flex items-start gap-4">
+ <div class="w-12 h-12 rounded-xl bg-pink-100 dark:bg-pink-900/40 flex items-center justify-center text-xl flex-shrink-0">🌐</div>
+ <div>
+ <h4 class="font-bold text-ink-900 dark:text-ink-100">Languages Known</h4>
+ <div class="flex gap-2 mt-2 flex-wrap">
+ <span class="bg-ink-100 dark:bg-ink-700 text-ink-600 dark:text-ink-300 text-xs font-semibold px-3 py-1 rounded-full">English</span>
+ <span class="bg-ink-100 dark:bg-ink-700 text-ink-600 dark:text-ink-300 text-xs font-semibold px-3 py-1 rounded-full">Hindi</span>
+ <span class="bg-ink-100 dark:bg-ink-700 text-ink-600 dark:text-ink-300 text-xs font-semibold px-3 py-1 rounded-full">Marathi</span>
+ </div>
+ </div>
+ </div>
+ </div>
+ </div>
+ </div>
+ </div>
+</section>
 
-                <div class="language">                   
-                    <div class="language-box">                        
-                        <h2 class="language-title"><i class="fa fa-language fuser" aria-hidden="true"></i>Languages</h2>
-                        <div class="language-list">
-                            <h5 class="language-text"><b><i class="fa fa-star" aria-hidden="true"></i> English</b></h5>
-                            <h5 class="language-text"><b><i class="fa fa-star" aria-hidden="true"></i> Hindi</b></h5>
-                            <h5 class="language-text"><b><i class="fa fa-star" aria-hidden="true"></i> Marathi</b></h5>
-                        </div>
-                    </div>
-                </div>
+<!-- CONTACT -->
+<section id="contact" class="py-24 bg-white dark:bg-ink-800 transition-colors duration-300">
+ <div class="max-w-6xl mx-auto px-4 sm:px-6">
+ <div class="section-reveal">
+ <p class="text-brand-500 text-xs font-bold uppercase tracking-widest mb-2">Let's Connect</p>
+ <h2 class="serif text-4xl sm:text-5xl font-bold mb-4">Get in Touch</h2>
+ <div class="w-12 h-1 bg-gradient-to-r from-brand-500 to-indigo-500 rounded-full mb-12"></div>
+ </div>
+ <div class="grid lg:grid-cols-1 gap-12">
+<!-- Form -->
+<!-- Info -->
+ <div class="section-reveal space-y-4">
+ <h3 class="font-bold text-xl mb-6 text-ink-900 dark:text-ink-100">Contact Details</h3>
+ <a href="mailto:pratikamberkar5@gmail.com" class="flex items-center gap-4 bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 rounded-2xl p-5 hover:border-brand-400 transition-all duration-200 hover:-translate-x-1 group">
+ <div class="w-12 h-12 bg-brand-100 dark:bg-brand-900/40 rounded-xl flex items-center justify-center text-xl flex-shrink-0">✉️</div>
+ <div>
+ <p class="text-xs text-ink-400 uppercase tracking-wider mb-0.5">Email</p>
+ <p class="font-semibold text-ink-900 dark:text-ink-100 group-hover:text-brand-500 transition-colors text-sm">pratikamberkar5@gmail.com</p>
+ </div>
+ </a>
+ <a href="tel:+918286619460" class="flex items-center gap-4 bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 rounded-2xl p-5 hover:border-brand-400 transition-all duration-200 hover:-translate-x-1 group">
+ <div class="w-12 h-12 bg-green-100 dark:bg-green-900/30 rounded-xl flex items-center justify-center text-xl flex-shrink-0">📞</div>
+ <div>
+ <p class="text-xs text-ink-400 uppercase tracking-wider mb-0.5">Phone</p>
+ <p class="font-semibold text-ink-900 dark:text-ink-100 group-hover:text-brand-500 transition-colors">+91 82866 19460</p>
+ </div>
+ </a>
+ <a href="https://github.com/pratikamberkar" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 rounded-2xl p-5 hover:border-brand-400 transition-all duration-200 hover:-translate-x-1 group">
+ <div class="w-12 h-12 bg-ink-100 dark:bg-ink-700 rounded-xl flex items-center justify-center text-xl flex-shrink-0">🐙</div>
+ <div>
+ <p class="text-xs text-ink-400 uppercase tracking-wider mb-0.5">GitHub</p>
+ <p class="font-semibold text-ink-900 dark:text-ink-100 group-hover:text-brand-500 transition-colors">github.com/pratikamberkar</p>
+ </div>
+ </a>
+ <a href="https://www.linkedin.com/in/pratik-amberkar/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 bg-ink-50 dark:bg-ink-900 border border-ink-200 dark:border-ink-700 rounded-2xl p-5 hover:border-brand-400 transition-all duration-200 hover:-translate-x-1 group">
+ <div class="w-12 h-12 bg-blue-100 dark:bg-blue-900/30 rounded-xl flex items-center justify-center text-xl flex-shrink-0">💼</div>
+ <div>
+ <p class="text-xs text-ink-400 uppercase tracking-wider mb-0.5">LinkedIn</p>
+ <p class="font-semibold text-ink-900 dark:text-ink-100 group-hover:text-brand-500 transition-colors">linkedin.com/in/pratikamberkar</p>
+ </div>
+ </a>
+ <div class="bg-gradient-to-br from-brand-500 to-indigo-600 rounded-2xl p-6 text-white">
+ <h4 class="serif text-xl font-bold mb-2">Open to Opportunities</h4>
+ <p class="text-brand-100 text-sm leading-relaxed mb-4">Looking for a reliable, experienced backend engineer? Let's build something great together.</p>
+ <a href="mailto:pratikamberkar5@gmail.com" class="inline-flex items-center gap-2 bg-white text-brand-600 font-bold text-sm px-5 py-2.5 rounded-full hover:-translate-y-0.5 transition-transform">
+ Hire Me →
+ </a>
+ </div>
+ </div>
+ </div>
+ </div>
+</section>
 
-            </div>
+<!-- FOOTER -->
+<footer class="bg-ink-900 dark:bg-black text-ink-400 py-10 px-4 text-center">
+ <p class="serif text-2xl font-bold text-white mb-1">Pratik Amberkar</p>
+ <p class="text-sm mb-5">Senior Backend Developer · Mumbai, India</p>
+ <div class="flex flex-wrap justify-center gap-4 sm:gap-6 text-xs uppercase tracking-wider mb-6">
+ <a href="#about" class="hover:text-brand-400 transition-colors">About</a>
+ <a href="#skills" class="hover:text-brand-400 transition-colors">Skills</a>
+ <a href="#experience" class="hover:text-brand-400 transition-colors">Experience</a>
+ <a href="#education" class="hover:text-brand-400 transition-colors">Education</a>
+ <a href="#contact" class="hover:text-brand-400 transition-colors">Contact</a>
+ </div>
+ <p class="text-xs text-ink-600">© 2026 Pratik Arun Amberkar. All rights reserved.</p>
+</footer>
 
-        </div>
+<script>
+// Dark Mode
+const html = document.documentElement;
+const sun = document.getElementById('sunIcon');
+const moon = document.getElementById('moonIcon');
+const toggle = document.getElementById('themeToggle');
+const saved = localStorage.getItem('theme');
+const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+function setTheme(dark) {
+ if (dark) { html.classList.add('dark'); sun.classList.remove('hidden'); moon.classList.add('hidden'); }
+ else { html.classList.remove('dark'); sun.classList.add('hidden'); moon.classList.remove('hidden'); }
+ localStorage.setItem('theme', dark ? 'dark' : 'light');
+}
+setTheme(saved === 'dark' || (!saved && prefersDark));
+toggle.addEventListener('click', () => setTheme(!html.classList.contains('dark')));
 
-    </div>
+// Mobile Menu
+const menuBtn = document.getElementById('mobileMenuBtn');
+const menu = document.getElementById('mobileMenu');
+menuBtn.addEventListener('click', () => menu.classList.toggle('hidden'));
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.add('hidden')));
 
-    <footer class="footer">
-        
-        <div class="footer-group">
-            <p>Find me on social media</p>
-            <div class="footer-social">
-                <a href="https://www.facebook.com/pratik.amberkar.9" class="social-link" target="_blank"><i class="fa fa-facebook"></i></a>
-                <a href="https://www.instagram.com/pratik_amberkar/" class="social-link" target="_blank"><i class="fa fa-instagram"></i></a>
-                
-            </div>
-            <button class="cv-button"><a href=""><i class="fa fa-download"></i> Download CV</a></button>
-        </div>
+// Scroll Reveal
+const reveals = document.querySelectorAll('.section-reveal');
+const observer = new IntersectionObserver((entries) => {
+ entries.forEach((e, i) => {
+ if (e.isIntersecting) { setTimeout(() => e.target.classList.add('visible'), i * 80); observer.unobserve(e.target); }
+ });
+}, { threshold: 0.1 });
+reveals.forEach(el => observer.observe(el));
 
-    </footer>
+// Contact Form
+function handleForm(e) {
+ e.preventDefault();
+ const btn = document.getElementById('submitBtn');
+ const msg = document.getElementById('formMsg');
+ btn.disabled = true;
+ btn.innerHTML = '<svg class="w-4 h-4 animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8z"></path></svg> Sending...';
+ setTimeout(() => {
+ const name = document.getElementById('fname').value;
+ const email = document.getElementById('femail').value;
+ const subject = document.getElementById('fsubject').value;
+ const message = document.getElementById('fmessage').value;
+	window.location.href = `mailto:pratikamberkar5@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent('Name: '+name+'\nEmail: '+email+'\n\n'+message)}`;
+ msg.classList.remove('hidden');
+ btn.innerHTML = '✅ Sent!';
+ setTimeout(() => { btn.disabled=false; btn.innerHTML='<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg> Send Message'; document.getElementById('contactForm').reset(); msg.classList.add('hidden'); }, 4000);
+ }, 1200);
+}
 
+// Download CV
+function downloadCV(e) {
+ e.preventDefault();
+ const content = `PRATIK ARUN AMBERKAR
+Senior Backend Developer
+Mumbai, India | +91 82866 19460 | pratikamberkar5@gmail.com
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PROFESSIONAL SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Senior Backend Developer with 7+ years of experience in designing, developing, and
+optimizing high-performance web applications. Specialized in PHP (Core PHP, Laravel)
+and WordPress, with additional proficiency in frontend technologies (HTML, CSS,
+JavaScript, Bootstrap) for seamless full-stack development. Skilled in building scalable
+backend systems, custom CMS platforms, RESTful APIs, and secure third-party
+integrations.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+WORK EXPERIENCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Senior Backend Developer — Pivotroots (Aug 2022 – Present)
+ • Maintaining and enhancing site features, troubleshooting issues
+ • Developing REST APIs for seamless system interoperability
+ • Client issue resolution with regular follow-ups
+ • Collaborating with team and cross-functional departments
+ • Website speed optimization using GTmetrix and Pingdom
+
+Web Developer — 3 Minds Digital (Sep 2021 – Aug 2022)
+ • Creating responsive CMS websites with multiple functionalities
+ • Building landing pages and customizing WordPress themes/plugins
+ • Website speed optimization and Zeplin-to-HTML template building
+
+Web Expert — Aarav Infotech India Pvt. Ltd. (Jul 2020 – Sep 2021)
+ • Monthly website maintenance (speed, security, backup, broken links)
+ • Responsive CMS development and WordPress customization
+ • Client handling and issue resolution
+
+Web Developer — NS Media Solution (Jul 2017 – Jun 2021)
+ • Managing websites with a team of 2–3 developers; training new hires
+ • Server management on cPanel/WHM; DNS and domain configuration
+ • SSL certificate installation; Cloud infrastructure on GCP and AWS
+ • Android web view application development in Android Studio (Java)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SKILLS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Frontend: HTML5, CSS3, Bootstrap4, jQuery, JavaScript, SASS
+CMS: WordPress (Customize/REST API), Shopify, OpenCart
+Framework: Laravel
+Database: MySQL
+Web Tech: PHP
+OS: Ubuntu, Windows
+Web Server: Apache HTTP Server, Nginx
+Cloud: Google Cloud Platform (GCP), AWS
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EDUCATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+B.E. in Computer Engineering — Universal College of Engineering, Mumbai (Oct 2020)
+Diploma in Computer Engineering — Viva College of Diploma Engg. & Technology (Jun 2014)
+SSC (10th) — New English School and Junior College (2010)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CERTIFICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Python for Data Science, AI & Development (IBM) — Coursera
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+LANGUAGES: English, Hindi, Marathi
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━`;
+ const blob = new Blob([content], {type:'text/plain'});
+ const url = URL.createObjectURL(blob);
+ const a = document.createElement('a');
+ a.href = url; a.download = 'Pratik_Amberkar_CV.txt'; a.click();
+ URL.revokeObjectURL(url);
+}
+</script>
 </body>
-
-</html>
+</html
