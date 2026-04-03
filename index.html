@@ -12,6 +12,8 @@
 <meta property="og:type" content="website"/>
 <meta name="robots" content="index, follow"/>
 <link rel="canonical" href="https://pratikamberkar.dev"/>
+<link rel="apple-touch-icon" href="./assets/images/pratik-amberkar-favicon-180.png" sizes="180x180">
+<link rel="icon" type="image/png" href="./assets/images/pratik-amberkar-favicon.png" sizes="192x192">
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Frau… rel="stylesheet"/>
@@ -68,7 +70,19 @@ tailwind.config = {
 <!-- NAV -->
 <header class="fixed top-0 w-full z-50 nav-blur bg-ink-50/80 dark:bg-ink-900/80 border-b border-ink-200 dark:border-ink-700 transition-colors duration-300">
  <nav class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between" aria-label="Main navigation">
- <a href="#hero" class="serif text-xl font-bold gradient-text">PA</a>
+<a href="#hero" class="flex items-center group">
+  <!-- Light mode logo (dark blue) -->
+  <img 
+    src="./assets/images/pratik-amberkar-logo.png"
+    alt="Pratik Amberkar Logo" 
+    class="w-20 h-auto transition-transform duration-300 group-hover:scale-105 dark:hidden">
+  
+  <!-- Dark mode logo (white) -->
+  <img 
+	src="./assets/images/pratik-amberkar-logo-white.png" 
+    alt="Pratik Amberkar Logo" 
+    class="w-20 h-auto transition-transform duration-300 group-hover:scale-105 hidden dark:block">
+</a>
  <div class="hidden md:flex items-center gap-7">
  <a href="#about" class="text-sm font-medium text-ink-500 dark:text-ink-400 hover:text-brand-500 transition-colors">About</a>
  <a href="#skills" class="text-sm font-medium text-ink-500 dark:text-ink-400 hover:text-brand-500 transition-colors">Skills</a>
